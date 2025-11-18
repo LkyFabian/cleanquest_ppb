@@ -1,10 +1,18 @@
 # Project-level configuration.
 cmake_minimum_required(VERSION 3.14)
+<<<<<<< HEAD
 project(cleanquest LANGUAGES CXX)
 
 # The name of the executable created for the application. Change this to change
 # the on-disk name of your application.
 set(BINARY_NAME "cleanquest")
+=======
+project(newcleanquest LANGUAGES CXX)
+
+# The name of the executable created for the application. Change this to change
+# the on-disk name of your application.
+set(BINARY_NAME "newcleanquest")
+>>>>>>> b0b45efa174f64d7db133cf3d904b0e9850eb650
 
 # Explicitly opt in to modern CMake behaviors to avoid warnings with recent
 # versions of CMake.

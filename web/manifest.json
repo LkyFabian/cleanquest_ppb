@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
     "name": "cleanquest",
     "short_name": "cleanquest",
+=======
+    "name": "newcleanquest",
+    "short_name": "newcleanquest",
+>>>>>>> b0b45efa174f64d7db133cf3d904b0e9850eb650
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # cleanquest
 
 A new Flutter project.
@@ -14,3 +15,8 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# newcleanquest
+
+A new Flutter project.
+>>>>>>> b0b45efa174f64d7db133cf3d904b0e9850eb650

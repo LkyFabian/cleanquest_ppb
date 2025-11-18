@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
+<<<<<<< HEAD
         android:label="cleanquest"
+=======
+        android:label="newcleanquest"
+>>>>>>> b0b45efa174f64d7db133cf3d904b0e9850eb650
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

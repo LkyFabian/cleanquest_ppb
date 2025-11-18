@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 name: cleanquest
 description: "A new Flutter project."
 # The following line prevents the package from being accidentally published to
@@ -27,10 +28,21 @@ environment:
 # dependencies can be manually updated by changing the version numbers below to
 # the latest version available on pub.dev. To see which dependencies have newer
 # versions available, run `flutter pub outdated`.
+=======
+name: newcleanquest
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+>>>>>>> b0b45efa174f64d7db133cf3d904b0e9850eb650
 dependencies:
   flutter:
     sdk: flutter
 
+<<<<<<< HEAD
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
@@ -58,3 +70,12 @@ flutter:
   - assets/images/logo.png
 
  
+=======
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+>>>>>>> b0b45efa174f64d7db133cf3d904b0e9850eb650

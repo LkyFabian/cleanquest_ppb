@@ -21,6 +21,10 @@
   <key>CFBundleVersion</key>
   <string>1.0</string>
   <key>MinimumOSVersion</key>
+<<<<<<< HEAD
   <string>12.0</string>
+=======
+  <string>13.0</string>
+>>>>>>> b0b45efa174f64d7db133cf3d904b0e9850eb650
 </dict>
 </plist>
